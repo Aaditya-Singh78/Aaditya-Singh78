@@ -173,21 +173,6 @@ My analytics interests focus on translating structured and unstructured informat
 
 </details>
 
-<!-- ==================== COMMUNITY ==================== -->
-
-## Beyond GitHub
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Aadi-singh/)
-[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/aadityasingh)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15673515/aaditya-singh)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/896438397776834653)
-
-</div>
-
-</details>
-
 <!-- ==================== CONTACT ==================== -->
 ## Let's Connect!
 <div align='center'>
@@ -196,5 +181,9 @@ My analytics interests focus on translating structured and unstructured informat
 ![Profile Views](https://komarev.com/ghpvc/?username=Aaditya-Singh78&color=588157&style=flat-square&label=PROFILE+VIEWS)
 <br />
 <sub>Designed with purpose · &copy;2026</sub>
+[![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Aadi-singh/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/aadityasingh)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15673515/aaditya-singh)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/896438397776834653)
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:344E41,100:588157&height=100&section=footer" alt="Footer"/>
 </div>
