@@ -1,250 +1,204 @@
-<div align="center" border-size= 0px>
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:344E41,100:588157&height=220&section=header&text=Aaditya%20Singh&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Intelligence%20in%20Motion.&descAlignY=60&descSize=18" alt="Aaditya Singh"/>
+
+<a href="https://github.com/Aaditya-Singh78">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1500&color=588157&center=true&vCenter=true&width=440&lines=Product+%26+Business+Strategy;Data+Science+%26+Analytics;Software+%26+Systems+Engineering;Google+Summer+of+Code+2024" alt="Professional interests"/>
+</a>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-344E41?style=for-the-badge&logo=safari&logoColor=white)](https://aadityasingh.org/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadi-singh)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadityasingh29.01@gmail.com)
+
+</div>
+
+<!-- ==================== ABOUT ==================== -->
+
+## About Me
+
+<img align="right" src="./assets/logo.png" width="115" alt="Personal logo"/>
+
+I work at the intersection of **customer needs, business intelligence and technical feasibility**. My background in Electronics & Communication Engineering and MBA studies in Marketing & Business Analytics at BIT Mesra shapes how I approach products, systems and business problems.
+
+From contributing to open-source software through Google Summer of Code to working across industrial systems, financial audits, product concepts and customer-facing operations, I have developed a multidisciplinary perspective on how technology creates business value. I am interested in building products that are technically sound, commercially viable and grounded in customer needs.
+
+> I believe meaningful products emerge from the combination of: **Customer Understanding + Business Viability + Technical Feasibility**
+
+My approach emphasizes evidence-based decisions, clear prioritization, measurable objectives and continuous improvement.
+
+
+```mermaid
+flowchart LR
+    A[Discover] --> B[Define]
+    B --> C[Prioritize]
+    C --> D[Build]
+    D --> E[Measure]
+    E --> F[Iterate]
+    F -. Feedback .-> A
+
+    classDef node fill:#344E41,color:#fff,stroke:#588157
+    class A,B,C,D,E,F node
+```
+
+<br/>
+
+<!-- ==================== PROFESSIONAL FOCUS ==================== -->
+
+## What I Do
+
 <table>
 <tr>
-<td width="100" valign="middle">
-<img src="./assets/logo.png" alt="logo" width="100" height="100"/>
+<td width="33%" valign="top">
+
+### Product
+
+- Product discovery
+- Customer insights
+- Product strategy
+- Roadmaps & prioritization
+- Go-to-market strategy
+
 </td>
-<td valign="middle">
-<h1>Hi, I'm Aaditya Singh 👋</h1>
+<td width="33%" valign="top">
+
+### Analytics
+
+- Exploratory data analysis
+- Business intelligence
+- Statistical analysis
+- Product metrics
+- Machine learning exploration
+
+</td>
+<td width="33%" valign="top">
+
+### Engineering
+
+- Software development
+- APIs & backend systems
+- Database management
+- Automation
+- Open-source development
+
 </td>
 </tr>
 </table>
 
-</div>
+<!-- ==================== SELECTED WORK ==================== -->
+
+## Proof of Concept
+
+| Initiative | Focus |
+| :--- | :--- |
+| **Google Summer of Code 2024** | Open-source software development and engineering |
+| **Product Concepts** | Compliance-first solutions across transportation and healthcare |
+| **Industrial Engineering** | Participation in hot strip mill commissioning |
+| **Financial Systems** | Financial systems auditing within the steel industry |
+| **Customer Experience** | Customer requirements, adoption barriers and product feedback |
+
+<!-- ==================== KAGGLE ==================== -->
+
+## Data Science & Analytics
+
+<a href="https://www.kaggle.com/aadityas2">
+  <img align="right" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kaggle/kaggle-original.svg" width="65" alt="Kaggle"/>
+</a>
+
+My analytics interests focus on translating structured and unstructured information into useful insights for product and business decisions.
+
+| Focus Area | Exploration |
+| :--- | :--- |
+| Data Analysis | EDA, data cleaning and transformation |
+| Business Intelligence | Reporting, dashboards and decision support |
+| Statistics | Patterns, relationships and hypothesis testing |
+| Machine Learning | Predictive modelling and evaluation |
+| Product Analytics | Customer behaviour, adoption and retention |
+| Data Storytelling | Communicating findings in a business context |
+<!-- Add verified Kaggle notebook and dataset links here. -->
+
+<!-- ==================== TECH STACK ==================== -->
+
+## Technology Ecosystem
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aadi-singh)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aadityasingh29.01@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Safari-000000?style=for-the-badge&logo=Safari&logoColor=white)](https://aadityasingh.org/)
+### Data & Business Intelligence
+
+<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python and R"/>
+<img src="./assets/tableau.png" height="48" alt="Tableau"/>
+<img src="./assets/excel.png" height="48" alt="Excel"/>
+
+### Databases
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" alt="Oracle"/>
+
+### Programming & Development
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,go,swift,dart&theme=dark" alt="Programming languages"/>
+
+### Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,ansible,aws&theme=dark" alt="Cloud and infrastructure tools"/>
 
 </div>
 
-## About Me:
+<!-- ==================== GITHUB ACTIVITY ==================== -->
+
+## GitHub Statistics
 
 <div align="center">
 
-> *"Engineered different. Built to Last*
-
-</div>
-
-<div align="center">
-<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExZXRkcHVpZzFkemFjYmk5b3J2dXptNmNoMnRranZ5NHV2ZG1uYjIxMyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8RMyP2We9LGTPIqUB7/giphy.gif" alt="Happiness for contribution" />
-</div>
-
-
-Intelligence in Motion. 
-
-I was born at the place where customer truth meets technical reality the place where most products quietly fail or succeed.
-
-I’m an MBA in Marketing & Business Analytics at BIT Mesra, with a B.Tech in Electronics & Communication Engineering, worked on the strategy, analytics and go-to-market discipline that turns insight into shipped product.
-
-I deliberately walk along that seam. I've built compliance-first product concepts in transport and healthcare, contributed to production open-source infrastructure through Google Summer of Code, audited financial systems for one of India's largest steel enterprises, part of commissioning of hot strip mill and now work directly in customer-facing conversations every day. where I hear what makes people commit, what makes them hesitate, and what features actually carry weight versus what sounds good in a deck.
-
-That range is not spread out. It’s the same instinct, applied to different domains: figure out where the system breaks under real conditions, define what “working” really means, and build the fix in a form that survives the environment it ships into.
-
- I’m data-driven, steady in ambiguity, and I ruthlessly prioritise because the hardest product skill is saying ‘no’ to most things so the few that matter ship well.
-
-### What I bring:
-<i>
-
-- Technical Depth
-- Insightful Stats
-- Business Accumen
-
-</i>
-
-### Tools & Technologies
-
-<br />
-<div align="center">
-<!-- Analytics -->
-<a href="https://www.tableau.com/" target="_blank">
-  <img src="./assets/tableau.png" height="48" />
-</a>
-<a href="https://www.microsoft.com/en-us/microsoft-365/excel" target="_blank">
-  <img src="./assets/excel.png" height="48" />
-</a>
-</div>
-<!-- Database -->
-<div align="center">
-<a href="https://www.mysql.com/" target="_blank">
-  <img src="./assets/mysql.png" height="48" />
-</a>
-<a href="https://www.postgresql.org/" target="_blank">
-  <img src="./assets/postgresql.png" height="48" />
-</a>
-<a href="https://www.oracle.com/database/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" />
-</a>
-<a href="https://www.mongodb.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="48" />
-</a>
-</div>
-<!-- DevOps and Infra -->
-<div align="center">
-<a href="https://git-scm.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="48" />
-</a>
-<a href="https://github.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="48" />
-</a>
-<a href="https://www.docker.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="48" />
-</a>
-<a href="https://kubernetes.io/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="48" />
-</a>
-<a href="https://www.ansible.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="48" />
-</a>
-<a href="https://aws.amazon.com/" target="_blank">
-  <img src="./assets/aws.png" height="48" />
-</a>
-</div>
-<!-- Languages -->
-<div align="center">
-<a href="https://www.java.com/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="48" />
-</a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="48" />
-</a>
-<a href="https://www.typescriptlang.org/" target="_blank">
-  <img src="./assets/typescript.png" height="48" />
-</a>
-<a href="https://developer.apple.com/swift/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swift/swift-original.svg" height="48" />
-</a>
-<a href="https://dart.dev/" target="_blank">
-  <img src="./assets/dart.png" height="48" />
-</a>
-<a href="https://go.dev/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="48" />
-</a>
-<a href="https://www.python.org/" target="_blank">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="48" />
-</a>
-<a href="https://cran.r-project.org/" target="_blank">
-  <img src="./assets/rlang.png" height="48" />
-</a>
-</div>
-
-### Statistics
-
-
-<table style="border: none;">
-  <tr style="border: none;">
-    <td style="border: none;">
-      <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78" alt="GitHub Stats">
-    </td>
-    <td style="border: none;">
-      <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=languages" alt="Top Languages">
-    </td>
-  </tr>
-  <tr style="border: none;">
-    <td style="border: none;">
-      <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=contributions" alt="Contributions">
-    </td>
-    <td style="border: none;">
-      <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=top-repos" alt="Top Repos">
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%">
+<img width="100%" src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78" alt="GitHub statistics"/>
+</td>
+<td width="50%">
+<img width="100%" src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=languages" alt="Programming languages"/>
+</td>
+</tr>
+<tr>
+<td width="50%">
+<img width="100%" src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=contributions" alt="Contributions"/>
+</td>
+<td width="50%">
+<img width="100%" src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=Aaditya-Singh78&type=top-repos" alt="Top repositories"/>
+</td>
+</tr>
 </table>
-
-<!-- Fix(Blogs and Articles) Required to be Published -->
-<!-- ### Articles
-
-- [Blog1]()
-- [Blog2]()
-- [Blog3]()
-
-### Case Studies
-
-<div align="center">
-<a href="">
-<img src="https://img.shields.io/badge/Netflix-E50914?style=for-the-badge&logo=netflix&logoColor=white" alt="Netflix"/>
-</a>
-<a href="">
-<img src="https://img.shields.io/badge/Spotify-1ED760?style=for-the-badge&logo=spotify&logoColor=white" alt="Spotify"/>
-</a>
-<a href="">
-<img src="https://img.shields.io/badge/google-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Maps"/>
-</a>
-<a href="">
-<img src="https://img.shields.io/badge/Apple_Music-9933CC?style=for-the-badge&logo=apple-music&logoColor=white" alt="Apple Music"/>
-</a>
-</div> -->
-
-<!-- ### Recoginiton  -->
-
-
-## Forums
-
-Platforms where I practice problem solving, experiment with ideas, and engage with the developer community.
-
-<div align="center">
-<a href="https://codeforces.com/profile/aadityasingh" target="_blank">
-  <img src="https://img.shields.io/badge/Codeforces-445f9d?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces" style="outline:none;"/>
-</a>
-<a href="https://leetcode.com/u/Aadi-singh/" target="_blank">
-  <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=LeetCode&logoColor=%23FFA116" alt="LeetCode" style="outline:none;"/>
-</a>
-<a href="https://www.kaggle.com/aadityas2" target="_blank">
-  <img src="https://img.shields.io/badge/Kaggle-035a7d?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" style="outline:none;"/>
-</a>
-<a href="https://codepen.io/__aadityasingh" target="_blank">
-  <img src="https://img.shields.io/badge/Codepen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" style="outline:none;" />
-</a>
-</div>
-<div align="center">
-<a href="https://codesandbox.io/u/AADITYA-SINGH497" target="_blank">
-  <img src="https://img.shields.io/badge/Codesandbox-040404?style=for-the-badge&logo=codesandbox&logoColor=DBDBDB" alt="CodeSandbox" style="outline:none;"/>
-</a>
-<a href="https://replit.com/@AadityaSingh6" target="_blank">
-  <img src="https://img.shields.io/badge/Replit-DD1200?style=for-the-badge&logo=Replit&logoColor=white" alt="Replit" style="outline:none;"/>
-</a>
-<a href="https://stackoverflow.com/users/15673515/aaditya-singh" target="_blank">
-  <img src="https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="Stack Overflow" style="outline:none;" />
-</a>
-<!-- <a href="https://www.unrealengine.com/" target="_blank">
-  <img src="https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white" alt="Unreal Engine" />
-</a> -->
 </div>
 
+</details>
 
-## Connect
+<!-- ==================== COMMUNITY ==================== -->
 
-Stay connected and join the spaces where I share updates, discuss ideas, and collaborate with the community
+## Beyond GitHub
 
 <div align="center">
 
-<a href="https://slack.com/your-workspace-url" target="_blank">
-  <img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" alt="Slack" style="outline:none;"/>
-</a>
-<a href="https://www.reddit.com/user/Aaditya-Singh78" target="_blank">
-  <img src="https://img.shields.io/badge/Reddit-%23FF4500.svg?style=for-the-badge&logo=Reddit&logoColor=white" alt="Reddit" style="outline:none;"/>
-</a>
-<a href="https://discord.com/users/896438397776834653" target="_blank">
-  <img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" style="outline:none;"/>
-</a>
+[![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Aadi-singh/)
+[![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/aadityasingh)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15673515/aaditya-singh)
+[![CodePen](https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white)](https://codepen.io/__aadityasingh)
+[![CodeSandbox](https://img.shields.io/badge/CodeSandbox-151515?style=for-the-badge&logo=codesandbox&logoColor=white)](https://codesandbox.io/u/AADITYA-SINGH497)
+[![Replit](https://img.shields.io/badge/Replit-F26207?style=for-the-badge&logo=replit&logoColor=white)](https://replit.com/@AadityaSingh6)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://www.reddit.com/user/Aaditya-Singh78)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/896438397776834653)
 
 </div>
 
----
-<div align="center">
+</details>
 
-### <img src="./assets/coffee.png" height="24" align="center" /> Thanks for Visiting!
-
-Got questions, comments, or feedback?<br/>
-Feel free to reach out and contact me.
-
-<br/>
-
-<sub>Licensed under MIT · Aaditya Singh · All Rights Reserved</sub>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=588157&height=100&section=footer">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=588157&height=100&section=footer">
-  <img alt="Footer" src="https://capsule-render.vercel.app/api?type=waving&color=588157&height=100&section=footer">
-</picture>
+<!-- ==================== CONTACT ==================== -->
+## Let's Connect!
+<div align='center'>
+ 
+### <img src="./assets/coffee.png" height="48" align="center"/> Thanks for visiting!
+![Profile Views](https://komarev.com/ghpvc/?username=Aaditya-Singh78&color=588157&style=flat-square&label=PROFILE+VIEWS)
+<br />
+<sub>Designed with purpose · &copy;2026</sub>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:344E41,100:588157&height=100&section=footer" alt="Footer"/>
+</div>
