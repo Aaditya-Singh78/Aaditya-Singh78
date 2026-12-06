@@ -124,16 +124,12 @@ My analytics interests focus on translating structured and unstructured informat
 
 <div align="center">
 
-### Data & Business Intelligence
+### Product Management, Design & Discovery
 
-<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python and R"/>
-<img src="./assets/tableau.png" height="48" alt="Tableau"/>
-<img src="./assets/excel.png" height="48" alt="Excel"/>
+<img src="https://cdn.simpleicons.org/linear/5E6AD2" height="48" alt="Linear" title="Linear"/>
+<img src="https://www.google.com/s2/favicons?domain=granola.ai&sz=128" height="48" alt="Granola" title="Granola"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="48" alt="Figma" title="Figma"/>
 
-### Databases
-
-<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" alt="Oracle"/>
 
 ### Programming & Development
 
@@ -142,6 +138,14 @@ My analytics interests focus on translating structured and unstructured informat
 ### Cloud & Infrastructure
 
 <img src="https://skillicons.dev/icons?i=git,github,docker,kubernetes,ansible,aws&theme=dark" alt="Cloud and infrastructure tools"/>
+
+### Database & Business Intelligence
+
+<img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb&theme=dark" alt="Databases"/>
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="48" alt="Oracle"/>
+<img src="https://skillicons.dev/icons?i=python,r&theme=dark" alt="Python and R"/>
+<img src="./assets/tableau.png" height="48" alt="Tableau"/>
+<img src="./assets/excel.png" height="48" alt="Excel"/>
 
 </div>
 
@@ -180,10 +184,12 @@ My analytics interests focus on translating structured and unstructured informat
 ### <img src="./assets/coffee.png" height="48" align="center"/> Thanks for visiting!
 ![Profile Views](https://komarev.com/ghpvc/?username=Aaditya-Singh78&color=588157&style=flat-square&label=PROFILE+VIEWS)
 <br />
-<sub>Designed with purpose · &copy;2026</sub>
 [![LeetCode](https://img.shields.io/badge/LeetCode-181717?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/Aadi-singh/)
 [![Codeforces](https://img.shields.io/badge/Codeforces-445F9D?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/aadityasingh)
-[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/15673515/aaditya-singh)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/896438397776834653)
+<br />
+<sub>Designed with purpose · &copy;2026</sub>
+
+
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:344E41,100:588157&height=100&section=footer" alt="Footer"/>
 </div>
