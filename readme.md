@@ -129,7 +129,7 @@ My analytics interests focus on translating structured and unstructured informat
 <img src="https://cdn.simpleicons.org/linear/5E6AD2" height="48" alt="Linear" title="Linear"/>
 <img src="https://www.google.com/s2/favicons?domain=granola.ai&sz=128" height="48" alt="Granola" title="Granola"/>
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="48" alt="Figma" title="Figma"/>
-
+<img src="https://www.google.com/s2/favicons?domain=posthog.com&sz=128" height="48" alt="PostHog" title="PostHog"/>
 
 ### Programming & Development
 
